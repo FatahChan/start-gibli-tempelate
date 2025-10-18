@@ -1,0 +1,5 @@
+// @ts-check
+// @ts-ignore
+import { tanstackConfig } from '@tanstack/eslint-config'
+
+export default [...tanstackConfig]
